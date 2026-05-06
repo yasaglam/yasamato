@@ -1,0 +1,2 @@
+# yasamato
+my own repository
